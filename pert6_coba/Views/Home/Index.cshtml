@@ -1,0 +1,48 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <style>
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+        img {
+            height: 250px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Selamat datang di Website Kami</h1>
+        <nav>
+            <p>@Html.ActionLink("Home", "")</p>
+            <p>@Html.ActionLink("List Customers", "ListCustomers")</p>
+        </nav>
+        <img src="https://vm.lepkom.gunadarma.ac.id/assets/front/images/logo-lepkom.png" referrerpolicy="no-referrer" />
+
+        <hr /> 
+
+        <h2>Ini Judul Artikel (H2)</h2>
+        <h3>Ini Sub-judul yang lebih kecil (H3)</h3>
+
+        <p>
+            Ini adalah contoh paragraf. Kamu bisa menulis panjang lebar di sini 
+            tanpa perlu memikirkan enter, karena HTML akan mengaturnya sendiri.
+        </p>
+
+        <h3>Gambar (Contoh)</h3>
+        <img src="https://nitikbatik.anitech.id/api/go/uploads/product-images/bb0e0b2c-bcc1-4b30-bb32-2fefc1945867.png" alt="Gambar Kucing Lucu" referrerpolicy="no-referrer" />
+        
+
+        <a href="https://www.google.com">Klik ini untuk ke Google</a>
+
+    </div>
+</body>
+</html>
